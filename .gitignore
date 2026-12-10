@@ -1,0 +1,30 @@
+# Arduino and native build output
+build/
+.build/
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.exe
+*.pdb
+
+# IDE and operating system files
+.vs/
+.vscode/
+__vm/
+Debug/
+Release/
+*.sln
+*.vcxproj*
+*.user
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local Arduino CLI configuration
+arduino-cli.local.yaml
+
+# Simulator intermediates
+tools/simulator/frames/
+*.ppm

@@ -1,0 +1,20 @@
+ESP32-DongleDemo
+Copyright (c) 2026 Luis Llamas
+
+Original sketch, configuration, state and display integration code is licensed
+under Apache-2.0. See LICENSE.
+
+DongleDemo/src/bsp_lcd/esp_lcd_st7735.c and .h originate from the LILYGO
+T-Dongle-S3 LCD example (https://github.com/Xinyuan-LilyGO/T-Dongle-S3),
+Copyright (c) 2022 Xinyuan-LilyGO, MIT license. The color-order API was adapted
+for Arduino-ESP32 4.0.0. See LICENSES/LILYGO-MIT.txt.
+
+TFT_eSPI 2.5.43 by Bodmer is an external dependency, not vendored here.
+Its notices are reproduced in LICENSES/TFT-eSPI.txt.
+tools/simulator/fake/Font16.c and glcdfont.c are unmodified glyph tables from
+that release. See LICENSES/TFT-eSPI.txt for Bodmer and Adafruit notices.
+
+tools/simulator/GifWriter.h is reused from Luis Llamas's ESP32-BrickBreaker
+project (https://github.com/luisllamasbinaburo/ESP32-BrickBreaker), AGPL-3.0.
+The host simulator is distributed under AGPL-3.0-only; see
+LICENSES/AGPL-3.0.txt. This does not change the license of the Arduino sketch.
