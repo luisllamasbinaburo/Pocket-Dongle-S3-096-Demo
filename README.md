@@ -1,4 +1,4 @@
-# ESP32 Dongle Demo
+# Pocket Dongle-S3 0.96 Demo
 
 A small Arduino starter demo for the **Pocket Dongle-S3-0.96**: a greeting, a bouncing ball, and four colors selected with the BOOT button.
 
